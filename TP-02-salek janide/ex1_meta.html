@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- janide | dev102 | 13 | JAN -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- charset="UFT-8" -> accents cassés -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- width=1200 -> affichage cassé sur mobile -->
+  <meta name="description" content="Coopérative agricole de Guelmim">
+  <!-- value au lieu de content -> description ignorée -->
+  <meta name="keywords" content="agriculture, olivier, irrigation">
+  <!-- keyword au singulier -> mots-clés ignorés -->
+  <meta name="author" content="Coopérative Argan">
+  <!-- autor -> auteur non reconnu -->
+  <meta name="robots" content="index, follow">
+  <!-- meta robots dans body -> ignoré pour l'indexation -->
+  <link rel="icon" href="favicon.png">
+  <title>Ferme Argan - 13</title>
+  <!-- title vide + doublon -> onglet sans titre ou ambigu -->
+</head>
+<body>
+  <!-- h1 hors de body -> structure invalide -->
+  <h1>Bienvenue à la coopérative</h1>
+  <!-- encodage non UTF-8 -> caractères cassés -->
+  <p>Récolte, irrigation et formation.</p>
+</body>
+</html>
+Erreurs corrigées (problème → conséquence) :
+• charset="UFT-8" → accents cassés
+• width=1200 → affichage cassé sur mobile
+• value au lieu de content sur description → description ignorée par les moteurs
+• keyword au singulier → mots-clés non reconnus
+• autor → auteur non reconnu
+• <title></title> vide → onglet sans titre
+• second <title> en doublon → conflit de titre
+• <meta name="robots"> dans <body> → ignoré pour l'indexation
+• <h1> hors de <body> → structure HTML invalide
+• encodage non UTF-8 → caractères mal affichés
+• balises mal placées dans <head>/<body> → mauvaise interprétation de la page
+  

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- janide | dev102 | 13 | JAN -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AgriOrbit">
+  <meta name="author" content="janide">
+  <meta name="keywords" content="agriculture, satellite, stages">
+  <link rel="icon" href="favicon.png">
+  <title>AgriOrbit</title>
+</head>
+<body id="haut">
+  <header>
+    <img src="logo.png" alt="Logo AgriOrbit">
+    <h1>AgriOrbit</h1>
+    <nav>
+      <ul>
+        <li><a href="ex1_meta.html">Ex1</a></li>
+        <li><a href="ex2_semantique.html">Ex2</a></li>
+        <li><a href="ex3_titres.html">Ex3</a></li>
+        <li><a href="ex4_liens.html">Ex4</a></li>
+        <li><a href="ex5_planning.html">Ex5</a></li>
+        <li><a href="ex6_recolte.html">Ex6</a></li>
+        <li><a href="ex7_formulaire.html">Ex7</a></li>
+        <li><a href="#stages">Stages</a></li>
+        <li><a href="#preinscription">Préinscription</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="stages">
+      <h2>Stages</h2>
+      <article>
+        <h3>Drone</h3>
+        <figure>
+          <img src="drone.jpg" alt="Stage drone">
+          <figcaption>Stage drone</figcaption>
+        </figure>
+      </article>
+      <article>
+        <h3>Serre</h3>
+        <figure>
+          <img src="serre.jpg" alt="Stage serre">
+          <figcaption>Stage serre</figcaption>
+        </figure>
+      </article>
+      <article>
+        <h3>Satellite</h3>
+        <figure>
+          <img src="satellite.jpg" alt="Stage satellite">
+          <figcaption>Stage satellite</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <table border="1">
+      <caption>Stages AgriOrbit</caption>
+      <thead>
+        <tr>
+          <th scope="col">Stage</th>
+          <th scope="col">Durée</th>
+          <th scope="col">Places</th>
+          <th scope="col">Prix</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Drone</th>
+          <td>3 jours</td>
+          <td rowspan="3">23</td>
+          <td>1000 DH</td>
+        </tr>
+        <tr>
+          <th scope="row">Serre</th>
+          <td>4 jours</td>
+          <td>1200 DH</td>
+        </tr>
+        <tr>
+          <th scope="row">Satellite</th>
+          <td>5 jours</td>
+          <td>1500 DH</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section id="preinscription">
+      <h2>Préinscription</h2>
+      <form action="preinscription.php" method="post">
+        <label for="p_nom">Nom</label>
+        <input type="text" id="p_nom" name="nom" required>
+        <label for="p_email">Email</label>
+        <input type="email" id="p_email" name="email" required>
+        <label for="p_stage">Stage choisi</label>
+        <select id="p_stage" name="stage" required>
+          <option value="drone">Drone</option>
+          <option value="serre">Serre</option>
+          <option value="satellite">Satellite</option>
+        </select>
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+    <aside>
+      <p>Formation technique par satellite.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <address>Guelmim</address>
+    <p>21 décembre 2026</p>
+    <a href="#haut">Retour en haut</a>
+  </footer>
+</body>
+</html>

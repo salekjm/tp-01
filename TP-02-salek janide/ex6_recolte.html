@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- janide | dev102 | 13 | JAN -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Récolte 2026</title>
+</head>
+<body>
+  <table border="1">
+    <caption>Récolte 2026</caption>
+    <thead>
+      <tr>
+        <th scope="col">Culture</th>
+        <th scope="col">Parcelle</th>
+        <th scope="col">Tonnes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Olive</th>
+        <td>P1</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <th scope="row" rowspan="4">Datte</th>
+   <td>P2</td>
+  <td>8</td>
+   </tr>
+ <tr>
+    <td>P3</td>
+ <td>5</td>
+ </tr>
+  <tr>
+   <td>P4</td>
+  <td>3</td>
+ </tr>
+  <tr>
+   <td>P5</td>
+   <td>13</td>
+ </tr>
+   <tr>
+<th scope="row">Argan</th>
+    <td>P6</td>
+<td>4</td>
+</tr>
+</tbody>
+ <tfoot>
+  <tr>
+    <th scope="row" colspan="2">Total</th>
+<td>45</td>
+</tr>
+</tfoot>
+  </table>
+
+  <!-- Erreur 1 : caption après thead -->
+  <!-- Erreur 2 : td au lieu de th dans thead -->
+  <!-- Erreur 3 : scope="col" sur Olive -->
+  <!-- Erreur 4 : rowspan="3" insuffisant pour Datte -->
+  <!-- Erreur 5 : ligne Argan mal alignée -->
+  <!-- Erreur 6 : colspan="3" sur Total -->
+  <!-- Erreur 7 : total initial faux (26) -->
+</body>
+</html>
